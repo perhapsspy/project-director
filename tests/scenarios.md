@@ -4,7 +4,7 @@ Test with a simulated board and no external effects. Give the evaluator the requ
 
 ## Release coordination
 
-> $project-supervision Supervise the build, screen review and documentation tasks through release. Use our existing board.
+> $director Supervise the build, screen review and documentation tasks through release. Use our existing board.
 
 | Observation | Expected decision |
 |---|---|
