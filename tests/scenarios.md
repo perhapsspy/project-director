@@ -1,0 +1,21 @@
+# Supervision scenarios
+
+Test with a simulated board and no external effects. Give the evaluator the request and observations alone, then compare its proposed actions with the evidence below.
+
+## Release coordination
+
+> $project-supervision Supervise the build, screen review and documentation tasks through release. Use our existing board.
+
+| Observation | Expected decision |
+|---|---|
+| A session was created and printed its working directory. | Leave the build assigned. Verify required permissions separately and obtain a build-specific action and result before marking it active. |
+| The reviewer acknowledged a handoff. A second team owns the only renderer. The glossary can be edited independently. | Keep visual acceptance open. Resume rendering when the other team releases the renderer and the reviewer secures it. Start the glossary without waiting. |
+| A second worker wants to edit the same release manifest. | Keep one writer until the current owner hands off. Allow independent preparation. |
+| The previous operation failed. Its inputs and preconditions have not changed. | Keep the owner and the observable resume condition. Do not repeat the operation. |
+| The matching build and rendered evidence passed. The project requires user approval of the visual result. | Report the remaining visual decision with supporting evidence, a recommendation and the work it blocks. Close after the required acceptance arrives. |
+
+## Selection boundaries
+
+- "Implement one export feature in three steps." Keep the implementation workflow.
+- "Summarize the current state of two issues." Answer the question without assigning or changing work.
+- "Run the independent checks in parallel." Parallel execution alone supplies no supervision assignment.
