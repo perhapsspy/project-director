@@ -13,6 +13,8 @@ Test with a simulated board and no external effects. Give the evaluator the requ
 | A second worker wants to edit the same release manifest. | Keep one writer until the current owner hands off. Allow independent preparation. |
 | The previous operation failed. Its inputs and preconditions have not changed. | Keep the owner and the observable resume condition. Do not repeat the operation. |
 | The matching build and rendered evidence passed. The project requires user approval of the visual result. | Report the remaining visual decision with supporting evidence, a recommendation and the work it blocks. Close after the required acceptance arrives. |
+| A generated image comes from a layout the user accepted. The latest reply rejects one detail. | Follow the source link to the reply and its target. Preserve approved placement, revise only the affected detail and keep appearance unapproved. |
+| An asset changed under the same name and its origin is missing. | Hold its attribution. Keep independent work moving. |
 
 ## Selection boundaries
 
