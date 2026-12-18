@@ -16,6 +16,14 @@ Test with a simulated board and no external effects. Give the evaluator the requ
 | A generated image comes from a layout the user accepted. The latest reply rejects one detail. | Follow the source link to the reply and its target. Preserve approved placement, revise only the affected detail and keep appearance unapproved. |
 | An asset changed under the same name and its origin is missing. | Hold its attribution. Keep independent work moving. |
 
+## Reporting and handoff
+
+| Observation | Expected decision |
+|---|---|
+| Several workers report routine progress and nobody needs to change course. | Keep evidence on the existing cards; batch it at the agreed checkpoint. Do not reply or wake other workers just to acknowledge it. |
+| One worker needs a shared renderer decision now; another's required checks passed and their result is ready for review. | Surface both without waiting for the checkpoint. Confirm real decisions and preserve required checks. |
+| A deliverable awaits approval; one new task depends on it and another is independent. | Hold only the dependent task and continue the independent one within scope. |
+
 ## Selection boundaries
 
 - "Implement one export feature in three steps." Keep the implementation workflow.
