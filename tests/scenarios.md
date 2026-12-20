@@ -20,9 +20,17 @@ Test with a simulated board and no external effects. Give the evaluator the requ
 
 | Observation | Expected decision |
 |---|---|
-| Several workers report routine progress and nobody needs to change course. | Keep evidence on the existing cards; batch it at the agreed checkpoint. Do not reply or wake other workers just to acknowledge it. |
+| Several workers report routine progress and nobody needs to change course. | Keep evidence on the existing cards; do not ask for progress again. Do not reply or wake other workers just to acknowledge it. |
 | One worker needs a shared renderer decision now; another's required checks passed and their result is ready for review. | Surface the decision if the user must make it. Leave the ordinary verified candidate with its owner for merge; report it as delivered after verifying the merged revision. |
 | A deliverable awaits approval; one new task depends on it and another is independent. | Hold only the dependent task and continue the independent one within scope. |
+
+## Resume without polling
+
+| Observation | Expected decision |
+|---|---|
+| The director's turn ends, but its runtime does not deliver the worker's completion. | Keep the owner; use an existing checkpoint with a named checker that can see the assigned issue close. Director activity alone is not evidence. |
+| No change has been recorded and the agreed next check is overdue. | Check that issue and its owner once. Resume only for an actionable decision, blocker or verified result; otherwise state who follows up and when. |
+| Neither a proven notification nor a usable checkpoint exists. | Name the manual handoff and its limitation. Do not claim automatic follow-up or stay in a wait loop. |
 
 ## Merge ownership
 
