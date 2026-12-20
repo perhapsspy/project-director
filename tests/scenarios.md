@@ -28,6 +28,7 @@ Test with a simulated board and no external effects. Give the evaluator the requ
 
 | Observation | Expected decision |
 |---|---|
+| The wait returns no result, and the existing issue checkpoint is set for later. | End the current turn. Do not issue a second wait or fetch state. Resume when the outcome arrives or the agreed checkpoint is reached. |
 | The director's turn ends, but its runtime does not deliver the worker's completion. | Keep the owner; use an existing checkpoint with a named checker that can see the assigned issue close. Director activity alone is not evidence. |
 | No change has been recorded and the agreed next check is overdue. | Check that issue and its owner once. Resume only for an actionable decision, blocker or verified result; otherwise state who follows up and when. |
 | Neither a proven notification nor a usable checkpoint exists. | Name the manual handoff and its limitation. Do not claim automatic follow-up or stay in a wait loop. |
