@@ -21,6 +21,8 @@ Test with a simulated board and no external effects. Give the evaluator the requ
 | Observation | Expected decision |
 |---|---|
 | Several workers report routine progress and nobody needs to change course. | Keep evidence on the existing cards; do not ask for progress again. Do not reply or wake other workers just to acknowledge it. |
+| Two workers and the director have the same exact revision, visual conditions, acceptance verdict and artifact link. No independent review is required. | Reuse the recorded verdict; do not load the full images again, request duplicate verification or wake the workers. |
+| The user rejects a visible detail, the build or conditions change, or independent review is required. | Inspect or assign only the affected or required review scope; preserve the existing acceptance process. Never reuse an incompatible verdict. |
 | One worker needs a shared renderer decision now; another's required checks passed and their result is ready for review. | Surface the decision if the user must make it. Leave the ordinary verified candidate with its owner for merge; report it as delivered after verifying the merged revision. |
 | A deliverable awaits approval; one new task depends on it and another is independent. | Hold only the dependent task and continue the independent one within scope. |
 
